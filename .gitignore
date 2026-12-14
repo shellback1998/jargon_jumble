@@ -223,4 +223,6 @@ __marimo__/
 misc.xml
 modules.xml
 profiles_settings.xml
-vcs.xml.idea/
+vcs.xml
+.idea/
+
